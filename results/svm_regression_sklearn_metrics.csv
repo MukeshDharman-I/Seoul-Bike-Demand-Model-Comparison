@@ -1,0 +1,2 @@
+Model,Train_R2,Test_R2,Test_MAE
+svm regression (sklearn),0.8227481769568811,0.7339608586010722,204.7629911578693

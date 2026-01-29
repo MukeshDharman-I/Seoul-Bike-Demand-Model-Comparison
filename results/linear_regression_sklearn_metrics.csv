@@ -1,0 +1,2 @@
+Model,Train_R2,Test_R2,Test_MAE
+Linear regression (sklearn),0.6833066949052685,0.6203046594814836,301.65732410028284

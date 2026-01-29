@@ -1,0 +1,2 @@
+Model,Train_R2,Test_R2,Test_MAE
+polynomial Regression (scratch),0.6913023102641891,0.6389505916899876,0.456898668132752

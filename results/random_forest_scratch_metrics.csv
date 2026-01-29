@@ -1,0 +1,2 @@
+Model,Train_R2,Test_R2,Test_MAE
+random forest (scratch),0.7061900476830547,0.6716345320545483,262.1764358920104

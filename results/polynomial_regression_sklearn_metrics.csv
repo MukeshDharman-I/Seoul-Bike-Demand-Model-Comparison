@@ -1,0 +1,2 @@
+Model,Train_R2,Test_R2,Test_MAE
+polynomial regression (sklearn),0.7336419302362103,0.6834806340825541,245.60399829144333
